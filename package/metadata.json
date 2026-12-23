@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "io.github.joaorca.sysdeck",
+        "Name": "sysdeck",
+        "Description": "Processor, memory, graphics card, disks, RAID and system state of this computer, with temperatures and alerts",
+        "Description[pt_BR]": "Processador, memória, placa de vídeo, discos, RAID e estado do sistema deste computador, com temperaturas e avisos",
+        "Icon": "utilities-system-monitor",
+        "Category": "System Information",
+        "Version": "0.1.0",
+        "License": "MIT",
+        "Website": "https://github.com/joaorca/sysdeck",
+        "Authors": [
+            {
+                "Name": "João R C Almeida"
+            }
+        ]
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

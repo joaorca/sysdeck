@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  title:       main
+  description: Settings of the sysdeck widget (read by Plasma as Plasmoid.configuration)
+  author:      João R C Almeida
+  created:     2026-12-23
+  type:        read
+  usage:       loaded by Plasma
+-->
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <entry name="language" type="String">
+      <label>Language of the texts: "system" (the Plasma language), "en" or "pt_BR".</label>
+      <default>system</default>
+    </entry>
+    <entry name="cpuWarn" type="Int">
+      <label>Processor temperature: yellow from this value.</label>
+      <default>75</default>
+    </entry>
+    <entry name="cpuCritical" type="Int">
+      <label>Processor temperature: red from this value.</label>
+      <default>88</default>
+    </entry>
+    <entry name="gpuWarn" type="Int">
+      <label>Graphics card temperature: yellow from this value.</label>
+      <default>80</default>
+    </entry>
+    <entry name="gpuCritical" type="Int">
+      <label>Graphics card temperature: red from this value.</label>
+      <default>87</default>
+    </entry>
+    <entry name="nvmeWarn" type="Int">
+      <label>NVMe temperature: yellow from this value.</label>
+      <default>70</default>
+    </entry>
+    <entry name="nvmeCritical" type="Int">
+      <label>NVMe temperature: red from this value.</label>
+      <default>80</default>
+    </entry>
+    <entry name="hddWarn" type="Int">
+      <label>Hard disk temperature: yellow from this value.</label>
+      <default>50</default>
+    </entry>
+    <entry name="hddCritical" type="Int">
+      <label>Hard disk temperature: red from this value.</label>
+      <default>58</default>
+    </entry>
+    <entry name="ramWarn" type="Int">
+      <label>RAM in use: yellow from this value.</label>
+      <default>70</default>
+    </entry>
+    <entry name="ramCritical" type="Int">
+      <label>RAM in use: red from this value.</label>
+      <default>85</default>
+    </entry>
+    <entry name="diskWarn" type="Int">
+      <label>Disk space in use: yellow from this value.</label>
+      <default>70</default>
+    </entry>
+    <entry name="diskCritical" type="Int">
+      <label>Disk space in use: red from this value.</label>
+      <default>85</default>
+    </entry>
+    <entry name="mounts" type="String">
+      <label>Mount points to show, separated by commas; only the mounted ones appear.</label>
+      <default>/, /storage</default>
+    </entry>
+    <entry name="ignoreUnits" type="String">
+      <label>Patterns of failed units to ignore, separated by commas.</label>
+      <default>app-*</default>
+    </entry>
+    <entry name="hiddenCards" type="StringList">
+      <label>Cards not shown: cpu, memory, gpu, disks, raid, system, battery.</label>
+      <default></default>
+    </entry>
+    <entry name="backupFile" type="String">
+      <label>File whose modification date is the last backup; empty hides it.</label>
+      <default></default>
+    </entry>
+    <entry name="backupDays" type="Int">
+      <label>Days after which the last backup turns yellow.</label>
+      <default>35</default>
+    </entry>
+  </group>
+</kcfg>
